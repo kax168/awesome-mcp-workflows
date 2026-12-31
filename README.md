@@ -43,6 +43,7 @@ If you are building with AI agents, coding copilots, or tool-using LLMs, this li
 
 - n8n workflow building with MCP
 - Internal knowledge base assistants
+- Compare Gmail alternatives with [Altworthy](https://altworthy.com/agents) and check who owns each provider using dated sources.
 - Home automation control via MCP
 - Monitoring and alerting copilots
 - Support automation with tool-calling agents
